@@ -1,0 +1,79 @@
+Git - Global Information Tracker
+
+yum install git -y - to install git
+
+Git --version
+git init
+touch index.html
+vi index.html
+git status
+git config --global user.name "Srinivasu Pamarthi"
+git config --global user.name "srinivasupamarthi07@gmail.com"
+git add .
+git commit -m "New file created"
+git status
+git log
+ll
+git checkout -b Dev
+ll
+touch script.js
+vi script.js
+git status
+git config --global user.name "Rakesh"
+git config --global user.email "rakesh@gmail.com"
+git add .
+git commit -m "New file created"
+git status
+git log
+ll
+git checkout -b Prod
+ll
+touch style.css
+vi style.css
+git status
+git config --global user.name "Srinivas.S"
+git config --global user.name "srinivas.s@gmail.com"
+git add .
+git commit -m "New file created"
+git status
+git log
+ll
+git remote add origin https://github.com/srinivasupamarthi/Git-Project.git
+git push origin master
+git push origin Dev
+git push origin Prod
+
+
+ASSIGNMNET 1:
+
+IN THIS ASSIGNMNET USER-1 IS GOING TO CREATE BRANCHES 
+AND COMMITCODE LATER PUSH TO GITHUB USER-2 IS GOING TO FORK THE REPO 
+AND ADD SOME MORE CODE ON IT THEN LATER THE BOTH OCDES ARE GOING TO 
+MERGE TO THE MASTER BRANCH AND FINALLY WE WILL GET THE CODE TO REVIEW.
+
+
+First I created a Git repository named Git-Project and then created three branches in it
+
+In the Master branch I created an index.html file and added some content to it Then I added the file and committed the changes
+
+Next I created the Dev branch In this branch I created a script.js file added some content to it and then added and committed the changes
+
+After that I created the Prod branch In this branch I created a style.css file added some content to it and then added and committed the changes
+
+Once I completed the work on all three branches I pushed them to my GitHub repository
+
+Then I merged the Dev and Prod branches into the Master branch using Compare & Pull Request on GitHub
+
+After that I pulled the updated Master branch from GitHub into my local Git repository
+
+Next I merged the Dev branch with the Prod branch locally
+
+Finally I successfully created my Git and GitHub repositories and completed the branch merging process
+
+Fork
+
+I forked the devops_repository from Srinivasu Satrapu's GitHub account to my own GitHub account
+
+Then I cloned the forked repository to my local system created a new branch and added a new file to it
+
+After adding the content to the file I added and committed the changes and pushed the new branch to my GitHub repository

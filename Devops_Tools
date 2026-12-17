@@ -1,0 +1,17 @@
+Git & Github
+Jenkins
+Ansible
+Maven
+Docker
+Kuberntes
+Terraform
+Promethueus & Grfana
+
+======================
+package management:-
+
+amazon-linux  - yum module - yellowdog update & modifier
+ubuntu        - apt module - advance package tool
+redhat        - rpm module - redhat package management
+suse linux    - dnf module - denified packages
+macos         - brew module - binary runtime environment wireless
